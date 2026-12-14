@@ -1,0 +1,15 @@
+name: chat_studio
+description: AI chat with API, attachments and agent
+publish_to: none
+version: 1.0.0+1
+environment:
+  sdk: ">=3.5.0 <4.0.0"
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  shared_preferences: ^2.3.3
+  file_picker: ^8.1.6
+flutter:
+  uses-material-design: true
